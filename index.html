@@ -8,8 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
   <style>
     body {
       font-family: 'Inter', sans-serif;
@@ -159,24 +157,19 @@
     <div class="animate-glow absolute -top-20 -left-20 w-72 h-72 rounded-full bg-blue-600/40 blur-3xl pointer-events-none"></div>
     <div class="animate-glow absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-amber-500/35 blur-3xl pointer-events-none" style="animation-delay: 1.5s;"></div>
     <div class="animate-glow absolute top-1/3 right-1/4 w-56 h-56 rounded-full bg-emerald-500/25 blur-3xl pointer-events-none" style="animation-delay: 0.8s;"></div>
-
     <div class="relative z-10 max-w-2xl mx-auto">
       <div class="animate-float inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 text-4xl sm:text-5xl shadow-2xl shadow-amber-500/30 mb-6 border-2 border-amber-200">
         🏆
       </div>
-
       <p class="animate-rise text-xs sm:text-sm font-bold tracking-[0.35em] text-sky-400 uppercase mb-3" style="animation-delay: 0.15s;">
         WE ALL CAN GRAB IT ...
       </p>
-
       <h1 class="animate-rise text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight text-shimmer" style="animation-delay: 0.3s;">
         WELCOME TO THE ACHIEVEMENT WORLD
       </h1>
-
       <p class="animate-rise text-sm sm:text-base text-slate-300 mt-4 max-w-md mx-auto" style="animation-delay: 0.45s;">
         Plan your study targets, beat your deadlines, and build a future you are proud of.
       </p>
-
       <button onclick="enterAchievementWorld()" class="animate-rise mt-8 px-8 py-3.5 bg-gradient-to-r from-blue-600 via-sky-500 to-emerald-500 hover:scale-105 active:scale-95 text-white font-extrabold text-sm sm:text-base rounded-2xl shadow-xl shadow-blue-500/30 transition transform cursor-pointer" style="animation-delay: 0.6s;">
         Enter Portal →
       </button>
@@ -184,33 +177,12 @@
   </div>
 
   <div id="watermarkBg" class="watermark-bg" aria-hidden="true"></div>
-
   <canvas id="confettiCanvas" class="hidden"></canvas>
 
   <div class="sticky top-0 z-30 bg-slate-900 text-sky-300 shadow-md border-b border-sky-500/30">
     <marquee behavior="scroll" direction="left" scrollamount="6" class="py-2 text-xs sm:text-sm font-bold tracking-widest uppercase">
-       COMPLETE  YOUR TARGET IN   STUDY  MAKE YOURSELF  PROUD
+      STAY DISCIPLINED • BEAT THE CLOCK • EARN YOUR TROPHY
     </marquee>
-  </div>
-
-  <div id="otpEmailPopup" class="hidden fixed top-14 right-4 z-50 w-80 max-w-[92vw] bg-white rounded-2xl shadow-2xl border-2 border-blue-600 p-4 panel-anim">
-    <div class="flex items-start justify-between gap-2 mb-2">
-      <div class="flex items-center gap-2">
-        <span class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-sm">✉</span>
-        <div>
-          <p class="text-xs font-extrabold text-slate-900">Simulated Email Inbox</p>
-          <p id="otpPopupRecipient" class="text-[11px] text-slate-500 truncate max-w-[180px]">to: user@example.com</p>
-        </div>
-      </div>
-      <button onclick="closeOtpPopup()" class="text-slate-400 hover:text-slate-700 text-sm font-bold cursor-pointer">✕</button>
-    </div>
-    <p id="otpPopupReason" class="text-xs text-slate-600 mb-2">Your verification code:</p>
-    <div class="bg-blue-50 border border-blue-200 rounded-xl py-2.5 px-3 text-center">
-      <span id="otpPopupCode" class="font-mono text-2xl font-extrabold tracking-[0.35em] text-blue-700">000000</span>
-    </div>
-    <button onclick="copyOtpCode()" class="mt-2.5 w-full py-1.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg transition cursor-pointer">
-      Copy 6-Digit Code
-    </button>
   </div>
 
   <div id="toastBox" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 text-sm font-medium transition-all"></div>
@@ -228,9 +200,8 @@
             </span>
             Student Task Manager
           </h1>
-          <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-500 mt-0.5">Select your portal below to continue securely</p>
+          <p id="headerSubtitle" class="text-xs sm:text-sm text-slate-500 mt-0.5">Select your portal below to continue</p>
         </div>
-
         <div class="flex items-center gap-2.5">
           <button onclick="toggleTheme()" id="themeToggleBtn" title="Toggle Dark/Light Mode" class="px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-bold shadow-sm transition cursor-pointer">
             🌙
@@ -256,7 +227,7 @@
 
     <section id="portalSelectScreen" class="panel-anim max-w-3xl mx-auto py-4">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-2xl transition">
+        <div class="surface-card bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-2xl transition">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center mb-4">
               <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -265,7 +236,7 @@
             </div>
             <h2 class="text-xl font-extrabold text-slate-900">Student Portal</h2>
             <p class="text-sm text-slate-600 mt-1.5">
-              Sign in or create your personal student account. Manage assignments, deadlines, alarms, and track your study history.
+              Instant access with no password or OTP. Manage assignments, deadlines, alarms, study timer, and prizes.
             </p>
             <p class="text-xs text-blue-600 font-mono mt-3">Route: #student</p>
           </div>
@@ -283,7 +254,7 @@
             </div>
             <h2 class="text-xl font-extrabold text-white">Owner / Admin Portal</h2>
             <p class="text-sm text-slate-300 mt-1.5">
-              Authorized owner access only.
+              Password-protected owner console. View participants, tasks, and profile photos.
             </p>
           </div>
           <button onclick="navigateTo('admin')" class="mt-6 w-full py-3 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl shadow transition cursor-pointer">
@@ -293,91 +264,66 @@
       </div>
     </section>
 
-    <section id="studentAuthScreen" class="hidden panel-anim max-w-md mx-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200 p-5 sm:p-6">
+    <section id="studentAuthScreen" class="hidden panel-anim max-w-md mx-auto surface-card bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200 p-5 sm:p-6">
       <div class="flex items-center justify-between mb-4">
         <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-bold uppercase tracking-wide">Student Portal</span>
         <button onclick="navigateTo('')" class="text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer">← All Portals</button>
       </div>
 
-      <div class="flex justify-center gap-4 text-xs sm:text-sm font-semibold border-b border-slate-200 pb-2.5 mb-4">
-        <button id="sModeLoginBtn" onclick="switchStudentAuthMode('login')" class="text-blue-600 border-b-2 border-blue-600 pb-1 cursor-pointer">Sign In</button>
-        <button id="sModeRegisterBtn" onclick="switchStudentAuthMode('register')" class="text-slate-500 hover:text-slate-800 pb-1 cursor-pointer">Register</button>
-        <button id="sModeForgotBtn" onclick="switchStudentAuthMode('forgot')" class="text-slate-500 hover:text-slate-800 pb-1 cursor-pointer">Forgot Password</button>
+      <div class="flex bg-slate-100 p-1 rounded-xl mb-4">
+        <button id="sAuthLoginTab" type="button" onclick="switchStudentAuthTab('login')" class="flex-1 py-2 text-xs sm:text-sm font-bold rounded-lg bg-white text-blue-600 shadow-sm transition cursor-pointer">
+          Login
+        </button>
+        <button id="sAuthRegisterTab" type="button" onclick="switchStudentAuthTab('register')" class="flex-1 py-2 text-xs sm:text-sm font-bold rounded-lg text-slate-600 hover:text-slate-800 transition cursor-pointer">
+          Create Account
+        </button>
       </div>
 
       <form id="studentLoginForm" class="space-y-3.5">
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Student Email</label>
-          <input type="email" id="sLoginEmail" required placeholder="student@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Name or Email</label>
+          <input type="text" id="sLoginIdentity" required placeholder="e.g. Subham or student@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-600 mb-1">Password</label>
-          <input type="password" id="sLoginPassword" required placeholder="Enter your password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+          <div class="relative">
+            <input type="password" id="sLoginPassword" required placeholder="Enter your password" class="w-full pl-3.5 pr-10 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+            <button type="button" onclick="togglePasswordVisibility('sLoginPassword', this)" class="absolute inset-y-0 right-0 px-3 flex items-center text-slate-400 hover:text-slate-700 cursor-pointer" aria-label="Toggle password visibility">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+            </button>
+          </div>
         </div>
-        <button type="submit" class="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl shadow transition text-sm cursor-pointer">
-          Send 6-Digit Verification Code
+        <button type="submit" class="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow transition text-sm cursor-pointer">
+          Login to Student Dashboard →
         </button>
       </form>
 
       <form id="studentRegisterForm" class="hidden space-y-3.5">
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Full Name</label>
-          <input type="text" id="sRegName" required placeholder="Your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Your Name</label>
+          <input type="text" id="sRegName" required placeholder="e.g. Subham" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Email (Username)</label>
-          <input type="email" id="sRegEmail" required placeholder="student@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Mobile Number (For Password Recovery)</label>
-          <input type="tel" id="sRegPhone" required placeholder="e.g. 9876543210" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Email (Optional)</label>
+          <input type="email" id="sRegEmail" placeholder="student@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-600 mb-1">Create Password</label>
-          <input type="password" id="sRegPassword" required minlength="4" placeholder="At least 4 characters" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+          <div class="relative">
+            <input type="password" id="sRegPassword" required minlength="4" placeholder="At least 4 characters" class="w-full pl-3.5 pr-10 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
+            <button type="button" onclick="togglePasswordVisibility('sRegPassword', this)" class="absolute inset-y-0 right-0 px-3 flex items-center text-slate-400 hover:text-slate-700 cursor-pointer" aria-label="Toggle password visibility">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+            </button>
+          </div>
         </div>
-        <button type="submit" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl shadow transition text-sm cursor-pointer">
-          Verify Email &amp; Create Account
-        </button>
-      </form>
-
-      <form id="studentForgotForm" class="hidden space-y-3.5">
-        <p class="text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-2.5">
-          Enter your registered <strong>Email</strong> or <strong>Mobile Number</strong> to receive a 6-digit OTP code and reset your password.
-        </p>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">Registered Email or Mobile Number</label>
-          <input type="text" id="sResetEmail" required placeholder="student@example.com or 9876543210" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">New Password</label>
-          <input type="password" id="sResetNewPassword" required minlength="4" placeholder="Enter new password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 outline-none text-sm" />
-        </div>
-        <button type="submit" class="w-full py-2.5 bg-amber-600 hover:bg-amber-700 text-white font-semibold rounded-xl shadow transition text-sm cursor-pointer">
-          Send Reset OTP Code
-        </button>
-      </form>
-
-      <form id="studentOtpForm" class="hidden space-y-3.5">
-        <div class="bg-blue-50 border border-blue-200 rounded-xl p-3 text-xs text-blue-800">
-          <p class="font-bold">2-Step Email Verification</p>
-          <p class="mt-0.5">Enter the 6-digit OTP code from the pop-up inbox to access your Student Portal.</p>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-600 mb-1">6-Digit OTP Code</label>
-          <input type="text" id="sOtpInput" maxlength="6" required placeholder="123456" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono text-center text-lg tracking-[0.3em] focus:ring-2 focus:ring-blue-500 outline-none" />
-        </div>
-        <button type="submit" class="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl shadow transition text-sm cursor-pointer">
-          Verify &amp; Enter Student Portal
-        </button>
-        <button type="button" onclick="cancelStudentOtp()" class="w-full py-2 text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer">
-          Cancel
+        <button type="submit" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl shadow transition text-sm cursor-pointer">
+          Create Account &amp; Enter →
         </button>
       </form>
     </section>
 
     <main id="studentDashboard" class="hidden panel-anim space-y-5">
-      <div class="bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-slate-200/80 p-4">
+      <div class="surface-card bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-slate-200/80 p-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center text-sm overflow-hidden border border-blue-200 shrink-0">
@@ -386,7 +332,7 @@
             </div>
             <div>
               <p class="font-bold text-slate-900 text-sm sm:text-base" id="studentNameDisplay">Student</p>
-              <p class="text-xs text-slate-500" id="studentEmailDisplay">email@example.com</p>
+              <p class="text-xs text-slate-500" id="studentEmailDisplay">No email provided</p>
             </div>
           </div>
 
@@ -395,7 +341,7 @@
               Enable Pop-up Alerts
             </button>
             <button onclick="studentLogout()" class="px-3 py-2 bg-slate-200 hover:bg-slate-300 text-slate-800 rounded-xl text-xs font-semibold transition cursor-pointer">
-              Logout
+              Switch User
             </button>
           </div>
         </div>
@@ -411,7 +357,7 @@
             History (<span id="historyBadge">0</span>)
           </button>
           <button id="tabProfileBtn" onclick="switchStudentTab('profile')" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
-            Profile &amp; Target
+            Profile
           </button>
         </div>
       </div>
@@ -562,20 +508,20 @@
         </div>
       </div>
 
-      <div id="tabHistory" class="hidden panel-anim bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-slate-200/80 p-4 sm:p-5">
+      <div id="tabHistory" class="hidden panel-anim surface-card bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-slate-200/80 p-4 sm:p-5">
         <h2 class="text-base font-bold text-slate-900">Assignment History</h2>
         <p class="text-xs text-slate-500 mb-3">Click any item to inspect details and restore it back to your active list.</p>
         <ul id="historyList" class="space-y-2.5"></ul>
         <p id="emptyHistoryMsg" class="hidden text-center text-sm text-slate-400 py-8">No history recorded yet.</p>
       </div>
 
-      <div id="tabProfile" class="hidden panel-anim bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-slate-200/80 p-4 sm:p-5 space-y-5">
+      <div id="tabProfile" class="hidden panel-anim surface-card bg-white/95 backdrop-blur-md rounded-2xl shadow-lg border border-slate-200/80 p-4 sm:p-5 space-y-5">
         <div>
           <h2 class="text-base font-bold text-slate-900">Profile Picture</h2>
           <p class="text-xs text-slate-500 mt-0.5">Your profile picture is visible to <strong>you</strong> and the <strong>Owner / Admin</strong>.</p>
         </div>
 
-        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row items-center gap-4">
+        <div class="surface-sub bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row items-center gap-4">
           <div class="w-20 h-20 rounded-full bg-blue-100 text-blue-700 font-extrabold text-2xl flex items-center justify-center overflow-hidden border-2 border-blue-500 shrink-0">
             <img id="profileTabPhoto" src="" alt="Your Profile" class="hidden w-full h-full object-cover" />
             <span id="profileTabInitial">S</span>
@@ -597,61 +543,23 @@
         <button onclick="navigateTo('')" class="text-xs font-semibold text-slate-400 hover:text-white cursor-pointer">← All Portals</button>
       </div>
 
-      <div class="flex justify-center gap-6 text-xs sm:text-sm font-semibold border-b border-slate-700 pb-2.5 mb-4">
-        <button id="aModeLoginBtn" onclick="switchAdminAuthMode('login')" class="text-amber-400 border-b-2 border-amber-400 pb-1 cursor-pointer">Owner Login</button>
-        <button id="aModeForgotBtn" onclick="switchAdminAuthMode('forgot')" class="text-slate-400 hover:text-white pb-1 cursor-pointer">Forgot Password</button>
-      </div>
-
       <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-3 mb-4 text-xs text-slate-300 flex items-center gap-2.5">
         <span class="text-amber-400 text-base">🔒</span>
-        <p>Authorized Owner access only. All credentials and account details are kept strictly confidential.</p>
+        <p>Authorized Owner access only. Enter your owner password to continue.</p>
       </div>
 
       <form id="adminLoginForm" class="space-y-3.5">
         <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">Owner Email</label>
-          <input type="email" id="aLoginEmail" required placeholder="Enter owner email" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
-        </div>
-        <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1">Owner Password</label>
-          <input type="password" id="aLoginPassword" required placeholder="Enter owner password" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
+          <div class="relative">
+            <input type="password" id="aLoginPassword" required placeholder="Enter owner password" class="w-full pl-3.5 pr-10 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
+            <button type="button" onclick="togglePasswordVisibility('aLoginPassword', this)" class="absolute inset-y-0 right-0 px-3 flex items-center text-slate-400 hover:text-amber-400 cursor-pointer" aria-label="Toggle password visibility">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+            </button>
+          </div>
         </div>
         <button type="submit" class="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl shadow transition text-sm cursor-pointer">
-          Send Admin Verification OTP
-        </button>
-      </form>
-
-      <form id="adminForgotForm" class="hidden space-y-3.5">
-        <p class="text-xs text-slate-300 bg-slate-800 border border-slate-700 rounded-lg p-2.5">
-          Enter your Owner <strong>Email</strong> or <strong>Mobile Number</strong> to receive a 6-digit OTP code and reset the Owner password.
-        </p>
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">Owner Email or Mobile Number</label>
-          <input type="text" id="aResetEmail" required placeholder="Enter owner email or mobile number" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">New Owner Password</label>
-          <input type="password" id="aResetNewPassword" required minlength="4" placeholder="Enter new password" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
-        </div>
-        <button type="submit" class="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl shadow transition text-sm cursor-pointer">
-          Send Owner Reset OTP
-        </button>
-      </form>
-
-      <form id="adminOtpForm" class="hidden space-y-3.5">
-        <div class="bg-amber-500/10 border border-amber-500/40 rounded-xl p-3 text-xs text-amber-200">
-          <p class="font-bold text-amber-400">Owner 2-Step Verification</p>
-          <p class="mt-0.5">Enter the 6-digit OTP code from the simulated email pop-up.</p>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">6-Digit Admin OTP Code</label>
-          <input type="text" id="aOtpInput" maxlength="6" required placeholder="123456" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white font-mono text-center text-lg tracking-[0.3em] focus:ring-2 focus:ring-amber-500 outline-none" />
-        </div>
-        <button type="submit" class="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl shadow transition text-sm cursor-pointer">
-          Verify &amp; Enter Admin Dashboard
-        </button>
-        <button type="button" onclick="cancelAdminOtp()" class="w-full py-2 text-xs font-semibold text-slate-400 hover:text-white cursor-pointer">
-          Cancel
+          Unlock Owner Dashboard →
         </button>
       </form>
     </section>
@@ -674,56 +582,80 @@
             Participants (<span id="adminParticipantCountBadge">0</span>)
           </button>
           <button id="adminTabSettingsBtn" onclick="switchAdminTab('settings')" class="px-4 py-2 rounded-xl text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">
-            Owner Account Settings
+            Owner Password Settings
           </button>
         </div>
       </div>
 
       <div id="adminTabParticipants" class="panel-anim space-y-4">
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
-          <div class="bg-white/95 rounded-2xl shadow border border-slate-200 p-4 text-center">
+          <div class="surface-card bg-white/95 rounded-2xl shadow border border-slate-200 p-4 text-center">
             <p id="statTotalParticipants" class="text-2xl font-extrabold text-slate-900">0</p>
             <p class="text-xs font-semibold text-slate-500">Total Participants</p>
           </div>
-          <div class="bg-white/95 rounded-2xl shadow border border-slate-200 p-4 text-center">
+          <div class="surface-card bg-white/95 rounded-2xl shadow border border-slate-200 p-4 text-center">
             <p id="statTotalTasksAll" class="text-2xl font-extrabold text-blue-600">0</p>
             <p class="text-xs font-semibold text-slate-500">Total Assignments</p>
           </div>
-          <div class="bg-white/95 rounded-2xl shadow border border-slate-200 p-4 text-center col-span-2 sm:col-span-1">
+          <div class="surface-card bg-white/95 rounded-2xl shadow border border-slate-200 p-4 text-center col-span-2 sm:col-span-1">
             <p id="statTotalPhotos" class="text-2xl font-extrabold text-emerald-600">0</p>
             <p class="text-xs font-semibold text-slate-500">Profile Photos Uploaded</p>
           </div>
         </div>
 
-        <div class="bg-white/95 rounded-2xl shadow-lg border border-slate-200 p-4 sm:p-5">
-          <h3 class="text-base font-bold text-slate-900 mb-3">Registered Students (Admin-Only Profile Photos)</h3>
+        <div class="surface-card bg-white/95 rounded-2xl shadow-lg border border-slate-200 p-4 sm:p-5">
+          <h3 class="text-base font-bold text-slate-900 mb-3">Registered Students</h3>
           <div id="adminParticipantsList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-          <p id="emptyParticipantsMsg" class="hidden text-center text-sm text-slate-400 py-8">No students have registered yet.</p>
+          <p id="emptyParticipantsMsg" class="hidden text-center text-sm text-slate-400 py-8">No students have entered yet.</p>
         </div>
       </div>
 
-      <div id="adminTabSettings" class="hidden panel-anim bg-white/95 rounded-2xl shadow-lg border border-slate-200 p-4 sm:p-5">
-        <h3 class="text-base font-bold text-slate-900 mb-1">Owner Account Settings</h3>
-        <p class="text-xs text-slate-500 mb-4">Update your Owner / Admin email address, mobile number, and password here.</p>
+      <div id="adminTabSettings" class="hidden panel-anim surface-card bg-white/95 rounded-2xl shadow-lg border border-slate-200 p-4 sm:p-5">
+        <h3 class="text-base font-bold text-slate-900 mb-1">Owner Password Settings</h3>
+        <p class="text-xs text-slate-500 mb-4">Change your Owner / Admin portal password below.</p>
         <form id="ownerSettingsForm" class="space-y-3.5 max-w-md">
           <div>
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Owner Email</label>
-            <input type="email" id="newOwnerEmail" required placeholder="Enter new owner email" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-600 mb-1">Owner Mobile Number (For Recovery)</label>
-            <input type="tel" id="newOwnerPhone" placeholder="Enter owner mobile number" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Owner Display Email</label>
+            <input type="email" id="newOwnerEmail" placeholder="owner@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
           </div>
           <div>
             <label class="block text-xs font-semibold text-slate-600 mb-1">New Owner Password</label>
-            <input type="password" id="newOwnerPassword" required minlength="4" placeholder="Enter new password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
+            <div class="relative">
+              <input type="password" id="newOwnerPassword" required minlength="4" placeholder="Enter new password" class="w-full pl-3.5 pr-10 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 outline-none text-sm" />
+              <button type="button" onclick="togglePasswordVisibility('newOwnerPassword', this)" class="absolute inset-y-0 right-0 px-3 flex items-center text-slate-400 hover:text-slate-700 cursor-pointer" aria-label="Toggle password visibility">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+              </button>
+            </div>
           </div>
           <button type="submit" class="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl shadow transition text-sm cursor-pointer">
-            Save Owner Credentials
+            Save Owner Password
           </button>
         </form>
       </div>
     </section>
+  </div>
+
+  <div id="historyModal" class="hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="celebrate-card bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 border border-slate-200">
+      <div class="flex items-start justify-between gap-2 mb-3">
+        <h3 class="text-lg font-extrabold text-slate-900">History Item Details</h3>
+        <button onclick="closeHistoryModal()" class="text-slate-400 hover:text-slate-700 font-bold cursor-pointer">✕</button>
+      </div>
+      <div class="space-y-2 text-sm text-slate-700">
+        <p><span class="font-semibold text-slate-500">Task:</span> <span id="hmTitle" class="font-bold text-slate-900"></span></p>
+        <p><span class="font-semibold text-slate-500">Deadline:</span> <span id="hmDeadline" class="font-mono"></span></p>
+        <p><span class="font-semibold text-slate-500">Status:</span> <span id="hmStatus" class="font-semibold text-blue-700"></span></p>
+        <p><span class="font-semibold text-slate-500">Saved On:</span> <span id="hmSavedOn" class="font-mono text-xs"></span></p>
+      </div>
+      <div class="flex gap-2.5 mt-5">
+        <button id="hmRestoreBtn" class="flex-1 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl text-sm shadow transition cursor-pointer">
+          Restore Task
+        </button>
+        <button onclick="closeHistoryModal()" class="px-4 py-2.5 bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold rounded-xl text-sm transition cursor-pointer">
+          Close
+        </button>
+      </div>
+    </div>
   </div>
 
   <div id="prizeModal" class="hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4">
@@ -760,23 +692,21 @@
       watermarkBg.appendChild(span);
     }
 
-    const STORAGE_STUDENTS = "stm_students_v2";
-    const STORAGE_OWNER = "stm_owner_v2";
-    const SESSION_STUDENT = "stm_session_student_v2";
-    const SESSION_ADMIN = "stm_session_admin_v2";
+    const STORAGE_STUDENTS = "stm_students_v3";
+    const STORAGE_OWNER = "stm_owner_v3";
+    const SESSION_STUDENT = "stm_session_student_v3";
+    const SESSION_ADMIN = "stm_session_admin_v3";
 
-    const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
-    const EMAILJS_SERVICE_ID = "YOUR_SERVICE_ID";
-    const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";
-
-    const isEmailJsConfigured =
-      EMAILJS_PUBLIC_KEY !== "YOUR_PUBLIC_KEY" &&
-      EMAILJS_SERVICE_ID !== "YOUR_SERVICE_ID" &&
-      EMAILJS_TEMPLATE_ID !== "YOUR_TEMPLATE_ID" &&
-      typeof emailjs !== "undefined";
-
-    if (isEmailJsConfigured) {
-      emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+    function showToast(message, isError = false) {
+      const toast = document.getElementById("toastBox");
+      if (!toast) return;
+      toast.innerText = message;
+      toast.className = `fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl shadow-2xl border text-sm font-medium transition-all ${
+        isError ? "bg-red-600 text-white border-red-400" : "bg-slate-900 text-white border-slate-700"
+      }`;
+      toast.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add("hidden"), 3500);
     }
 
     function getStudents() {
@@ -788,8 +718,7 @@
     function getOwner() {
       return JSON.parse(localStorage.getItem(STORAGE_OWNER)) || {
         email: "subhams81087@gmail.com",
-        phone: "",
-        password: "Subham@784896"
+        password: "Subham@78489.63031"
       };
     }
     function saveOwner(obj) {
@@ -797,9 +726,6 @@
     }
 
     let currentFilter = "all";
-    let pendingStudentOtp = null;
-    let pendingAdminOtp = null;
-    let currentOtpValue = "";
     let lastAlarmTaskName = "";
 
     const STUDY_QUOTES = [
@@ -824,58 +750,14 @@
       localStorage.setItem("stm_theme", isDark ? "dark" : "light");
     }
 
-    if (localStorage.getItem("stm_theme") === "dark") {
-      document.body.classList.add("dark-mode");
-      document.getElementById("themeToggleBtn").innerText = "☀️";
-    }
-
-    function generateOtp() {
-      return String(Math.floor(100000 + Math.random() * 900000));
-    }
-
-    function showOtpEmailPopup(email, reason, code) {
-      currentOtpValue = code;
-
-      if (isEmailJsConfigured) {
-        showToast(`Sending real OTP email to ${email}...`);
-        emailjs
-          .send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
-            to_email: email,
-            otp_code: code,
-            reason: reason
-          })
-          .then(() => {
-            showToast(`OTP sent to ${email}! Check your inbox (or spam).`);
-          })
-          .catch((err) => {
-            console.error("EmailJS Error:", err);
-            showToast("Email send failed — showing code in Simulated Inbox.", true);
-            document.getElementById("otpPopupRecipient").innerText = "to: " + email;
-            document.getElementById("otpPopupReason").innerText = reason;
-            document.getElementById("otpPopupCode").innerText = code;
-            document.getElementById("otpEmailPopup").classList.remove("hidden");
-          });
-        return;
-      }
-
-      document.getElementById("otpPopupRecipient").innerText = "to: " + email;
-      document.getElementById("otpPopupReason").innerText = reason;
-      document.getElementById("otpPopupCode").innerText = code;
-      document.getElementById("otpEmailPopup").classList.remove("hidden");
-    }
-
-    function closeOtpPopup() {
-      document.getElementById("otpEmailPopup").classList.add("hidden");
-    }
-
-    function copyOtpCode() {
-      const temp = document.createElement("textarea");
-      temp.value = currentOtpValue;
-      document.body.appendChild(temp);
-      temp.select();
-      document.execCommand("copy");
-      document.body.removeChild(temp);
-      showToast("OTP copied to clipboard!");
+    function togglePasswordVisibility(inputId, btn) {
+      const input = document.getElementById(inputId);
+      if (!input) return;
+      const isHidden = input.type === "password";
+      input.type = isHidden ? "text" : "password";
+      btn.innerHTML = isHidden
+        ? '<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l18 18" /></svg>'
+        : '<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>';
     }
 
     function navigateTo(route) {
@@ -884,11 +766,9 @@
     }
 
     function hideAllScreens() {
-      document.getElementById("portalSelectScreen").classList.add("hidden");
-      document.getElementById("studentAuthScreen").classList.add("hidden");
-      document.getElementById("studentDashboard").classList.add("hidden");
-      document.getElementById("adminAuthScreen").classList.add("hidden");
-      document.getElementById("adminDashboard").classList.add("hidden");
+      ["portalSelectScreen", "studentAuthScreen", "studentDashboard", "adminAuthScreen", "adminDashboard"].forEach((id) => {
+        document.getElementById(id).classList.add("hidden");
+      });
     }
 
     function renderRoute() {
@@ -897,14 +777,14 @@
       const subtitle = document.getElementById("headerSubtitle");
 
       if (hash === "#student") {
-        const studentEmail = sessionStorage.getItem(SESSION_STUDENT);
-        if (studentEmail && getStudents().some((s) => s.email === studentEmail)) {
+        const studentId = localStorage.getItem(SESSION_STUDENT);
+        if (studentId && getStudents().some((s) => s.id === studentId)) {
           subtitle.innerText = "Student Portal — Personal Assignments, Alarms & History";
           document.getElementById("studentDashboard").classList.remove("hidden");
-          loadStudentDashboard(studentEmail);
+          loadStudentDashboard();
         } else {
-          sessionStorage.removeItem(SESSION_STUDENT);
-          subtitle.innerText = "Student Portal — Secure Sign In & Verification";
+          localStorage.removeItem(SESSION_STUDENT);
+          subtitle.innerText = "Student Portal — Login or Create Account";
           document.getElementById("studentAuthScreen").classList.remove("hidden");
         }
       } else if (hash === "#admin") {
@@ -914,240 +794,135 @@
           document.getElementById("adminDashboard").classList.remove("hidden");
           loadAdminDashboard();
         } else {
-          subtitle.innerText = "Owner / Admin Portal — Restricted Verification";
+          subtitle.innerText = "Owner / Admin Portal — Password Verification";
           document.getElementById("adminAuthScreen").classList.remove("hidden");
         }
       } else {
-        subtitle.innerText = "Select your portal below to continue securely";
+        subtitle.innerText = "Select your portal below to continue";
         document.getElementById("portalSelectScreen").classList.remove("hidden");
       }
     }
 
     window.addEventListener("hashchange", renderRoute);
 
-    function switchStudentAuthMode(mode) {
-      ["studentLoginForm", "studentRegisterForm", "studentForgotForm", "studentOtpForm"].forEach((id) =>
-        document.getElementById(id).classList.add("hidden")
-      );
-      ["sModeLoginBtn", "sModeRegisterBtn", "sModeForgotBtn"].forEach((id) => {
-        document.getElementById(id).className = "text-slate-500 hover:text-slate-800 pb-1 cursor-pointer";
-      });
+    function switchStudentAuthTab(mode) {
+      const loginForm = document.getElementById("studentLoginForm");
+      const regForm = document.getElementById("studentRegisterForm");
+      const loginTab = document.getElementById("sAuthLoginTab");
+      const regTab = document.getElementById("sAuthRegisterTab");
+      const activeClass = "flex-1 py-2 text-xs sm:text-sm font-bold rounded-lg bg-white text-blue-600 shadow-sm transition cursor-pointer";
+      const idleClass = "flex-1 py-2 text-xs sm:text-sm font-bold rounded-lg text-slate-600 hover:text-slate-800 transition cursor-pointer";
 
-      if (mode === "login") {
-        document.getElementById("studentLoginForm").classList.remove("hidden");
-        document.getElementById("sModeLoginBtn").className = "text-blue-600 border-b-2 border-blue-600 pb-1 cursor-pointer";
-      } else if (mode === "register") {
-        document.getElementById("studentRegisterForm").classList.remove("hidden");
-        document.getElementById("sModeRegisterBtn").className = "text-blue-600 border-b-2 border-blue-600 pb-1 cursor-pointer";
-      } else if (mode === "forgot") {
-        document.getElementById("studentForgotForm").classList.remove("hidden");
-        document.getElementById("sModeForgotBtn").className = "text-blue-600 border-b-2 border-blue-600 pb-1 cursor-pointer";
+      if (mode === "register") {
+        loginForm.classList.add("hidden");
+        regForm.classList.remove("hidden");
+        loginTab.className = idleClass;
+        regTab.className = activeClass;
+      } else {
+        regForm.classList.add("hidden");
+        loginForm.classList.remove("hidden");
+        regTab.className = idleClass;
+        loginTab.className = activeClass;
       }
     }
-
-    function openStudentOtpGate(payload) {
-      pendingStudentOtp = payload;
-      ["studentLoginForm", "studentRegisterForm", "studentForgotForm"].forEach((id) =>
-        document.getElementById(id).classList.add("hidden")
-      );
-      document.getElementById("studentOtpForm").classList.remove("hidden");
-      document.getElementById("sOtpInput").value = "";
-      showOtpEmailPopup(payload.email, payload.reason, payload.code);
-    }
-
-    function cancelStudentOtp() {
-      pendingStudentOtp = null;
-      closeOtpPopup();
-      switchStudentAuthMode("login");
-    }
-
-    document.getElementById("studentLoginForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      initAudio();
-      const email = document.getElementById("sLoginEmail").value.trim().toLowerCase();
-      const password = document.getElementById("sLoginPassword").value;
-      const student = getStudents().find((s) => s.email === email && s.password === password);
-      if (!student) {
-        showToast("Invalid student email or password.", true);
-        return;
-      }
-      openStudentOtpGate({
-        type: "login",
-        email,
-        code: generateOtp(),
-        reason: "Student Login Verification Code:"
-      });
-    });
 
     document.getElementById("studentRegisterForm").addEventListener("submit", (e) => {
       e.preventDefault();
       initAudio();
       const name = document.getElementById("sRegName").value.trim();
       const email = document.getElementById("sRegEmail").value.trim().toLowerCase();
-      const phone = document.getElementById("sRegPhone").value.trim();
       const password = document.getElementById("sRegPassword").value;
 
-      if (getStudents().some((s) => s.email === email)) {
-        showToast("An account with this email already exists.", true);
-        return;
-      }
-
-      openStudentOtpGate({
-        type: "register",
-        name,
-        email,
-        phone,
-        password,
-        photo: "",
-        code: generateOtp(),
-        reason: "Confirm your new Student Account:"
-      });
-    });
-
-    document.getElementById("studentOtpForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const entered = document.getElementById("sOtpInput").value.trim();
-      if (!pendingStudentOtp || entered !== pendingStudentOtp.code) {
-        showToast("Incorrect 6-digit OTP code. Try again.", true);
+      if (!name || password.length < 4) {
+        showToast("Please enter a name and a password (min 4 characters).", true);
         return;
       }
 
       const students = getStudents();
-      if (pendingStudentOtp.type === "register") {
-        students.push({
-          name: pendingStudentOtp.name,
-          email: pendingStudentOtp.email,
-          phone: pendingStudentOtp.phone || "",
-          password: pendingStudentOtp.password,
-          photo: pendingStudentOtp.photo,
-          joinedAt: getFormattedNow(new Date()).full,
-          tasks: [],
-          history: []
-        });
-        saveStudents(students);
-        sessionStorage.setItem(SESSION_STUDENT, pendingStudentOtp.email);
-        showToast("Account verified & created!");
-      } else if (pendingStudentOtp.type === "login") {
-        sessionStorage.setItem(SESSION_STUDENT, pendingStudentOtp.email);
-        showToast("Verified! Welcome back.");
-      } else if (pendingStudentOtp.type === "reset") {
-        const idx = students.findIndex((s) => s.email === pendingStudentOtp.email);
-        if (idx !== -1) {
-          students[idx].password = pendingStudentOtp.newPassword;
-          saveStudents(students);
-        }
-        pendingStudentOtp = null;
-        closeOtpPopup();
-        switchStudentAuthMode("login");
-        showToast("Password reset successful! You can sign in now.");
+      const exists = students.some(
+        (s) =>
+          s.name.toLowerCase() === name.toLowerCase() ||
+          (email && s.email && s.email === email)
+      );
+
+      if (exists) {
+        showToast("An account with that name or email already exists. Please login.", true);
+        switchStudentAuthTab("login");
         return;
       }
 
-      pendingStudentOtp = null;
-      closeOtpPopup();
+      const newStudent = {
+        id: "stu_" + Date.now(),
+        name,
+        email: email || "",
+        password,
+        photo: "",
+        joinedAt: getFormattedNow(new Date()).full,
+        tasks: [],
+        history: [],
+        studySeconds: 0,
+        prizes: { bronze: false, silver: false, gold: false }
+      };
+      students.push(newStudent);
+      saveStudents(students);
+      localStorage.setItem(SESSION_STUDENT, newStudent.id);
+      document.getElementById("studentRegisterForm").reset();
+      showToast(`Account created! Welcome, ${name}!`);
+      renderRoute();
+    });
+
+    document.getElementById("studentLoginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      initAudio();
+      const identity = document.getElementById("sLoginIdentity").value.trim().toLowerCase();
+      const password = document.getElementById("sLoginPassword").value;
+
+      const students = getStudents();
+      const student = students.find(
+        (s) => s.name.toLowerCase() === identity || (s.email && s.email.toLowerCase() === identity)
+      );
+
+      if (!student) {
+        showToast("Account not found. Please create an account first.", true);
+        return;
+      }
+
+      if (student.password && student.password !== password) {
+        showToast("Incorrect password. Please try again.", true);
+        return;
+      }
+
+      if (!student.password) {
+        student.password = password;
+        saveStudents(students);
+      }
+
+      localStorage.setItem(SESSION_STUDENT, student.id);
+      document.getElementById("studentLoginForm").reset();
+      showToast(`Welcome back, ${student.name}!`);
       renderRoute();
     });
 
     function studentLogout() {
       pauseStudyTimer();
       stopAlarm();
-      sessionStorage.removeItem(SESSION_STUDENT);
-      showToast("Logged out of Student Portal.");
+      localStorage.removeItem(SESSION_STUDENT);
+      showToast("Switched out of Student Portal.");
       renderRoute();
-    }
-
-    function switchAdminAuthMode(mode) {
-      ["adminLoginForm", "adminForgotForm", "adminOtpForm"].forEach((id) =>
-        document.getElementById(id).classList.add("hidden")
-      );
-      ["aModeLoginBtn", "aModeForgotBtn"].forEach((id) => {
-        document.getElementById(id).className = "text-slate-400 hover:text-white pb-1 cursor-pointer";
-      });
-      if (mode === "login") {
-        document.getElementById("adminLoginForm").classList.remove("hidden");
-        document.getElementById("aModeLoginBtn").className = "text-amber-400 border-b-2 border-amber-400 pb-1 cursor-pointer";
-      } else if (mode === "forgot") {
-        document.getElementById("adminForgotForm").classList.remove("hidden");
-        document.getElementById("aModeForgotBtn").className = "text-amber-400 border-b-2 border-amber-400 pb-1 cursor-pointer";
-      }
-    }
-
-    function openAdminOtpGate(payload) {
-      pendingAdminOtp = payload;
-      ["adminLoginForm", "adminForgotForm"].forEach((id) =>
-        document.getElementById(id).classList.add("hidden")
-      );
-      document.getElementById("adminOtpForm").classList.remove("hidden");
-      document.getElementById("aOtpInput").value = "";
-      showOtpEmailPopup(payload.email, payload.reason, payload.code);
-    }
-
-    function cancelAdminOtp() {
-      pendingAdminOtp = null;
-      closeOtpPopup();
-      switchAdminAuthMode("login");
     }
 
     document.getElementById("adminLoginForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      const email = document.getElementById("aLoginEmail").value.trim().toLowerCase();
       const password = document.getElementById("aLoginPassword").value;
       const owner = getOwner();
-      if (email !== owner.email.toLowerCase() || password !== owner.password) {
-        showToast("Invalid Owner email or password.", true);
+      if (password !== owner.password) {
+        showToast("Incorrect Owner password.", true);
         return;
       }
-      openAdminOtpGate({
-        type: "login",
-        email: owner.email,
-        code: generateOtp(),
-        reason: "Owner / Admin Login OTP Code:"
-      });
-    });
-
-    document.getElementById("adminForgotForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const identifier = document.getElementById("aResetEmail").value.trim();
-      const lowerId = identifier.toLowerCase();
-      const newPassword = document.getElementById("aResetNewPassword").value;
-      const owner = getOwner();
-      const matchesEmail = lowerId === owner.email.toLowerCase();
-      const matchesPhone = owner.phone && owner.phone.replace(/\s+/g, "") === identifier.replace(/\s+/g, "");
-      if (!matchesEmail && !matchesPhone) {
-        showToast("Email or mobile number does not match the registered Owner account.", true);
-        return;
-      }
-      openAdminOtpGate({
-        type: "reset",
-        email: owner.email,
-        newPassword,
-        code: generateOtp(),
-        reason: `Owner Password Reset OTP Code (via ${identifier}):`
-      });
-    });
-
-    document.getElementById("adminOtpForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const entered = document.getElementById("aOtpInput").value.trim();
-      if (!pendingAdminOtp || entered !== pendingAdminOtp.code) {
-        showToast("Incorrect Admin OTP code.", true);
-        return;
-      }
-      if (pendingAdminOtp.type === "login") {
-        sessionStorage.setItem(SESSION_ADMIN, "true");
-        pendingAdminOtp = null;
-        closeOtpPopup();
-        showToast("Owner verification complete!");
-        renderRoute();
-      } else if (pendingAdminOtp.type === "reset") {
-        const owner = getOwner();
-        owner.password = pendingAdminOtp.newPassword;
-        saveOwner(owner);
-        pendingAdminOtp = null;
-        closeOtpPopup();
-        switchAdminAuthMode("login");
-        showToast("Owner password updated! Sign in now.");
-      }
+      sessionStorage.setItem(SESSION_ADMIN, "true");
+      document.getElementById("aLoginPassword").value = "";
+      showToast("Owner Portal unlocked!");
+      renderRoute();
     });
 
     function adminLogout() {
@@ -1157,14 +932,14 @@
     }
 
     function getCurrentStudent() {
-      const email = sessionStorage.getItem(SESSION_STUDENT);
-      return getStudents().find((s) => s.email === email) || null;
+      const id = localStorage.getItem(SESSION_STUDENT);
+      return getStudents().find((s) => s.id === id) || null;
     }
 
     function updateCurrentStudent(mutator) {
-      const email = sessionStorage.getItem(SESSION_STUDENT);
+      const id = localStorage.getItem(SESSION_STUDENT);
       const students = getStudents();
-      const idx = students.findIndex((s) => s.email === email);
+      const idx = students.findIndex((s) => s.id === id);
       if (idx === -1) return;
       mutator(students[idx]);
       saveStudents(students);
@@ -1174,7 +949,7 @@
       const student = getCurrentStudent();
       if (!student) return;
       document.getElementById("studentNameDisplay").innerText = student.name;
-      document.getElementById("studentEmailDisplay").innerText = student.email;
+      document.getElementById("studentEmailDisplay").innerText = student.email || "Student workspace";
       const initial = (student.name || "S").charAt(0).toUpperCase();
       document.getElementById("studentInitial").innerText = initial;
       document.getElementById("profileTabInitial").innerText = initial;
@@ -1266,7 +1041,6 @@
         updateCurrentStudent((student) => {
           student.studySeconds = (student.studySeconds || 0) + 1;
           student.prizes = student.prizes || { bronze: false, silver: false, gold: false };
-
           if (student.studySeconds >= BRONZE_SEC && !student.prizes.bronze) {
             student.prizes.bronze = true;
             unlockedPrize = "bronze";
@@ -1424,7 +1198,7 @@
 
       document.getElementById("taskInput").value = "";
       renderStudentTasks();
-      showToast("Assignment & alarm saved to your account!");
+      showToast("Assignment & alarm saved!");
     });
 
     function renderStudentTasks() {
@@ -1543,7 +1317,7 @@
 
       history.forEach((item, index) => {
         const li = document.createElement("li");
-        li.className = "p-3 bg-slate-50 hover:bg-blue-50 border border-slate-200 rounded-xl cursor-pointer transition flex items-center justify-between gap-2";
+        li.className = "surface-sub p-3 bg-slate-50 hover:bg-blue-50 border border-slate-200 rounded-xl cursor-pointer transition flex items-center justify-between gap-2";
         li.innerHTML = `
           <div>
             <p class="text-sm font-semibold text-slate-800">${escapeHtml(item.text)}</p>
@@ -1599,7 +1373,7 @@
           student.photo = reader.result;
         });
         updateStudentAvatarUI(reader.result);
-        showToast("Profile picture saved! Visible to you and Admin.");
+        showToast("Profile picture saved!");
       };
       reader.readAsDataURL(file);
     }
@@ -1621,9 +1395,8 @@
       const owner = getOwner();
       const students = getStudents();
 
-      document.getElementById("adminEmailBadge").innerText = owner.email;
-      document.getElementById("newOwnerEmail").value = owner.email;
-      document.getElementById("newOwnerPhone").value = owner.phone || "";
+      document.getElementById("adminEmailBadge").innerText = owner.email || "Owner";
+      document.getElementById("newOwnerEmail").value = owner.email || "";
       document.getElementById("adminParticipantCountBadge").innerText = students.length;
       document.getElementById("statTotalParticipants").innerText = students.length;
 
@@ -1638,7 +1411,7 @@
 
         const completedCount = (s.tasks || []).filter((t) => t.done).length;
         const card = document.createElement("div");
-        card.className = "flex items-center gap-3.5 p-3.5 bg-slate-50 border border-slate-200 rounded-2xl";
+        card.className = "surface-sub flex items-center gap-3.5 p-3.5 bg-slate-50 border border-slate-200 rounded-2xl";
 
         const avatarHtml = s.photo
           ? `<img src="${s.photo}" alt="${escapeHtml(s.name)}" class="w-14 h-14 rounded-full object-cover border-2 border-amber-500 shrink-0" />`
@@ -1648,7 +1421,7 @@
           ${avatarHtml}
           <div class="min-w-0 flex-1">
             <p class="font-bold text-slate-900 text-sm truncate">${escapeHtml(s.name)}</p>
-            <p class="text-xs text-slate-500 truncate">${escapeHtml(s.email)}</p>
+            <p class="text-xs text-slate-500 truncate">${escapeHtml(s.email || "No email")}</p>
             <p class="text-[11px] text-slate-600 mt-1">
               Tasks: <strong>${(s.tasks || []).length}</strong> (${completedCount} done) • History: <strong>${(s.history || []).length}</strong>
             </p>
@@ -1666,12 +1439,11 @@
     document.getElementById("ownerSettingsForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const newEmail = document.getElementById("newOwnerEmail").value.trim().toLowerCase();
-      const newPhone = document.getElementById("newOwnerPhone").value.trim();
       const newPassword = document.getElementById("newOwnerPassword").value;
-      saveOwner({ email: newEmail, phone: newPhone, password: newPassword });
-      document.getElementById("adminEmailBadge").innerText = newEmail;
+      saveOwner({ email: newEmail || "Owner", password: newPassword });
+      document.getElementById("adminEmailBadge").innerText = newEmail || "Owner";
       document.getElementById("newOwnerPassword").value = "";
-      showToast("Owner credentials updated successfully!");
+      showToast("Owner password updated successfully!");
     });
 
     let audioCtx;
@@ -1712,7 +1484,7 @@
           const btn = document.getElementById("notifBtn");
           btn.innerText = "Pop-ups Enabled";
           btn.classList.replace("bg-teal-700", "bg-emerald-700");
-          showToast("Pop-up alerts enabled for other tabs!");
+          showToast("Pop-up alerts enabled!");
         } else {
           showToast("Please allow notifications in browser settings.", true);
         }
@@ -1810,10 +1582,10 @@
       const f = getFormattedNow(new Date());
       document.getElementById("liveClock").innerText = `${f.dateStr}  |  ${f.timeStr}`;
 
-      const studentEmail = sessionStorage.getItem(SESSION_STUDENT);
-      if (studentEmail) {
+      const studentId = localStorage.getItem(SESSION_STUDENT);
+      if (studentId) {
         const students = getStudents();
-        const student = students.find((s) => s.email === studentEmail);
+        const student = students.find((s) => s.id === studentId);
         if (student) {
           let changed = false;
           student.tasks.forEach((task) => {
